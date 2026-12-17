@@ -3,7 +3,7 @@
 # * Task        : Batch 16 Python Task 4 - XML Supplier ASN Parser
 # * Purpose     : Flatten XML shipping notice line items, calculate line totals
 # *               and load the rows into PostgreSQL (stg_xml_supplier_asn)
-# * Author      : <your name>
+# * Author      : Darshana.K
 # * Date        : 17-12-2026
 # ******************************************************************************
 #

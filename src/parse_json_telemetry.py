@@ -3,7 +3,7 @@
 # * Task        : Batch 16 Python Task 4 - JSON Cold-Chain Telemetry Parser
 # * Purpose     : Flatten nested IoT sensor JSON, flag temperature excursions
 # *               and load the rows into PostgreSQL (stg_json_cold_chain)
-# * Author      : <your name>
+# * Author      : Darshana.K
 # * Date        : 17-12-2026
 # ******************************************************************************
 #
